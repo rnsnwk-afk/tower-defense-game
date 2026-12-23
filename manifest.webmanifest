@@ -1,0 +1,18 @@
+{
+  "name": "Грядка — овощи против жуков",
+  "short_name": "Грядка",
+  "description": "Защита грядки от жуков: горох, мята, арбуз, перец и подсолнух, три карты, 60 волн и режим без конца.",
+  "lang": "ru",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#5fc0f0",
+  "theme_color": "#5fc0f0",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

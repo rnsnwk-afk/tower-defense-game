@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Грядка — овощи против жуков</title>
+<meta name="claude:search" content="Защита башнями в браузере: овощи стреляют по жукам, которые идут к урожаю. Пять растений с тремя уровнями роста, шесть видов жуков, три карты, жук-король каждую десятую волну и бесконечный режим.">
+<meta name="description" content="Защита грядки от жуков: горох, мята, арбуз, перец и подсолнух, три карты, 60 волн и режим без конца.">
+<meta property="og:title" content="Грядка — овощи против жуков">
+<meta property="og:description" content="Защита грядки от жуков: горох, мята, арбуз, перец и подсолнух, три карты, 60 волн и режим без конца.">
+<meta name="theme-color" content="#5fc0f0">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@800&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="play.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas aria-label="Грядка"></canvas>
+<header class="hud"><span class="st1 coins" aria-label="Монеты">0</span><span class="st1 lives" aria-label="Жизни">0</span><span class="waves"></span><span class="sp"></span><button type="button" class="ib" id="sound"></button><button type="button" class="ib" id="pause"></button></header>
+<div class="dock"><div class="shop" role="group" aria-label="Что посадить"></div>
+<div class="card" hidden><canvas width="170" height="170"></canvas><div class="in2"><b></b><p></p></div><button type="button" class="ib x" aria-label="Закрыть"></button><div class="acts2"><button type="button" class="up"></button><button type="button" class="sell"></button></div></div>
+<div class="go"><button type="button" id="next">Пустить жуков</button><button type="button" id="fast" aria-pressed="false" aria-label="Вдвое быстрее">×2</button></div></div>
+<section class="cover" hidden></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
